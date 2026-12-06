@@ -1,0 +1,381 @@
+html, body {
+	height: 100%;
+	margin: 0;
+}
+
+body {
+    background-color: #1A1A1A;
+    color: #D7D7D7;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 0;
+	min-height: 100vh;
+	display: grid;
+	place-items: center;
+}
+
+button {
+    background-color: #3DFF91;
+    color: #1A1A1A;
+    border: none;
+    padding: 1.1rem 2.2rem;
+	font-size: 1.15rem;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+h1 {
+	margin: 0;
+}
+
+select {
+	appearance: none;
+	-webkit-appearance: none;
+	background-color: #242424;
+	color: #D7D7D7;
+	border: 2px solid #3DFF91;
+	padding: 0.7rem 2.5rem 0.7rem 1rem;
+	font-size: 1rem;
+	font-weight: 700;
+	cursor: pointer;
+    
+    /* Pure CSS chevron arrow (zero data-URI or SVG needed) */
+	background-image:
+		linear-gradient(45deg, transparent 50%, #3DFF91 50%),
+		linear-gradient(135deg, #3DFF91 50%, transparent 50%);
+	background-position:
+		calc(100% - 1.15rem) center,
+		calc(100% - 0.8rem) center;
+	background-size: 6px 6px, 6px 6px;
+	background-repeat: no-repeat;
+}
+
+select:hover {
+	background-color: #2E2E2E;
+}
+
+select:focus-visible {
+	outline: 2px solid #3DFF91;
+	outline-offset: 2px;
+}
+
+option {
+	background-color: #242424;
+	color: #D7D7D7;
+}
+
+
+.center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(24px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+
+.box {
+    background-color: #2E2E2E;
+    width: 90%;          /* fills 90% on small phone screens */
+	max-width: 600px;    /* caps width on wide desktop monitors */
+	min-height: 400px;   /* sets minimum height (grows if content needs more) */
+	padding: 2rem;
+    border: 2px solid #282727;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 0.75rem;
+}
+
+.jersey-10-regular {
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 6rem;
+}
+
+.jersey-10-regular-small {
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 3rem;
+}
+
+.google-sans-font {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+}
+
+.button-harm {
+    background-color: #ff3d3d;
+    color: #1A1A1A;
+    border: none;
+    padding: 1.1rem 2.2rem;
+	font-size: 1.15rem;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.back-btn {
+	position: fixed;
+	top: 1.5rem;
+	left: 1.5rem;
+	z-index: 10;
+	background-color: #282828;
+	color: #D7D7D7;
+	border: 2px solid #444444;
+	padding: 0.55rem 1.1rem;
+	font-size: 0.95rem;
+}
+
+.back-btn:hover {
+	border-color: #3DFF91;
+	color: #3DFF91;
+}
+
+.gacha-backdrop {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	height: 100vh;
+	z-index: 999;
+	background-color: rgba(0, 0, 0, 0.82);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 1.5rem;
+	box-sizing: border-box;
+	animation: fadeIn 0.2s ease-out forwards;
+}
+
+.gacha-card {
+	width: 100%;
+	max-width: 340px;
+	background-color: #242424;
+	border: 3px solid #3DFF91;
+	border-radius: 14px;
+	padding: 1.25rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.85rem;
+	box-shadow: 0 24px 60px rgba(0, 0, 0, 0.9);
+	animation: cardPopOut 0.25s cubic-bezier(0.2, 1.3, 0.4, 1) forwards;
+}
+
+.gacha-card[data-status='Critically Endangered'] {
+	border-color: #ef4444;
+}
+.gacha-card[data-status='Endangered'] {
+	border-color: #f97316;
+}
+.gacha-card[data-status='Vulnerable'] {
+	border-color: #eab308;
+}
+.gacha-card[data-status='Near Threatened'] {
+	border-color: #38bdf8;
+}
+
+.claim-btn {
+	margin-top: 0.25rem;
+	width: 100%;
+	padding: 0.75rem;
+	font-size: 1rem;
+}
+
+@keyframes fadeIn {
+	from { opacity: 0; }
+	to { opacity: 1; }
+}
+
+@keyframes cardPopOut {
+	from {
+		opacity: 0;
+		transform: scale(0.75) translateY(16px);
+	}
+	to {
+		opacity: 1;
+		transform: scale(1) translateY(0);
+	}
+}
+.deck-backdrop {
+	position: fixed;
+	inset: 0;
+	z-index: 40;
+	background-color: rgba(0, 0, 0, 0.72);
+}
+
+.deck-dock {
+	position: fixed;
+	bottom: 1.5rem;
+	right: 1.5rem;
+	z-index: 45;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+}
+
+.deck-pile {
+	position: relative;
+	width: 110px;
+	height: 145px;
+	padding: 0;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+}
+
+.pile-back,
+.pile-front {
+	position: absolute;
+	inset: 0;
+	border-radius: 12px;
+	border: 2px solid #3DFF91;
+	background-color: #242424;
+	box-shadow: 0 10px 24px rgba(0, 0, 0, 0.65);
+	transition: transform 0.2s ease;
+}
+
+.pile-back {
+	transform: rotate(-6deg) translate(-6px, -4px);
+	background-color: #1E1E1E;
+	border-color: #2A9D60;
+}
+
+.pile-front {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 0.35rem;
+	color: #FFFFFF;
+}
+
+.deck-fan {
+	position: fixed;
+	bottom: 11.5rem;
+	right: 2rem;
+	display: flex;
+	align-items: flex-end;
+	pointer-events: none;
+}
+
+.deck-fan.open {
+	pointer-events: auto;
+}
+
+.fan-card {
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	width: 175px;
+	background-color: #242424;
+	border: 2px solid #3DFF91;
+	border-radius: 12px;
+	padding: 0.65rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.45rem;
+	color: #FFFFFF;
+	font-size: 0.85rem;
+	box-shadow: 0 14px 32px rgba(0, 0, 0, 0.75);
+	transform-origin: bottom center;
+	opacity: 0;
+	transform: translate(0, 90px) scale(0.45);
+	transition:
+		transform 0.38s cubic-bezier(0.22, 1.25, 0.36, 1) calc(var(--i) * 35ms),
+		opacity 0.22s ease calc(var(--i) * 35ms);
+    cursor: pointer;
+}
+
+.deck-fan.open .fan-card {
+	opacity: 1;
+	transform:
+		translate(
+			calc(var(--i) * -125px),
+			calc(-20px - abs(var(--offset)) * 10px)
+		)
+		rotate(calc(var(--offset) * 4deg))
+		scale(1);
+}
+
+.deck-fan.open .fan-card:hover {
+	z-index: 10;
+	transform: translate(calc(var(--i) * -125px), -45px) rotate(0deg) scale(1.08);
+}
+
+.fan-card[data-status='Critically Endangered'] { border-color: #ef4444; }
+.fan-card[data-status='Endangered'] { border-color: #f97316; }
+.fan-card[data-status='Vulnerable'] { border-color: #eab308; }
+.fan-card[data-status='Near Threatened'] { border-color: #38bdf8; }
+
+.fan-status {
+	font-size: 0.65rem;
+	font-weight: 700;
+	text-transform: uppercase;
+	color: #B8B8B8;
+}
+
+.fan-art {
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	background-color: #161616;
+	border-radius: 8px;
+	overflow: hidden;
+	display: grid;
+	place-items: center;
+}
+
+.fan-art img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.deck-fan.open .fan-card {
+	opacity: 1;
+	pointer-events: auto;
+	cursor: pointer;
+	transform:
+		translate(
+			calc(var(--i) * -125px),
+			calc(-20px - abs(var(--offset)) * 10px)
+		)
+		rotate(calc(var(--offset) * 4deg))
+		scale(1);
+}
+
+.gacha-card {
+	width: 100%;
+	max-width: 340px;
+	max-height: 90vh;
+	overflow: hidden;
+	box-sizing: border-box;
+}
+
+.card-art {
+	width: 100%;
+	height: 190px;
+	background-color: #161616;
+	border: 1px solid #333333;
+	border-radius: 10px;
+	overflow: hidden;
+	flex-shrink: 0;
+}
+
+.card-art img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+

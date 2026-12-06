@@ -5,7 +5,7 @@
 	let cleanOpacity = $derived(Math.max(0, Math.min(1, health / 100)));
 </script>
 
-<div class="river-stage">
+<div class="river-stage google-sans-font">
 	<!-- Base polluted river image -->
 	<img src="/river-polluted.png" alt="Polluted river" class="layer" />
 
@@ -20,7 +20,7 @@
 	<!-- Smog overlay fades out as health rises -->
 	<div class="layer smog fade" style:opacity={smogOpacity}></div>
 
-	<span class="health-badge">River Health: {Math.round(health)}%</span>
+	<span class="health-badge google-sans-font">River Health: {Math.round(health)}%</span>
 </div>
 
 <style>
