@@ -1,0 +1,28 @@
+{
+  "extends": "$app/tsconfig",
+  "compilerOptions": {
+    "moduleResolution": "bundler",
+    "target": "ESNext",
+    "module": "ESNext",
+    "paths": {
+      "$lib": ["./src/lib"],
+      "$lib/*": ["./src/lib/*"]
+    },
+    "allowJs": true,
+    "checkJs": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "sourceMap": true,
+    "strict": true
+  },
+  "include": [
+    ".svelte-kit/**/*.d.ts",
+    "src/**/*",
+    "vite.config.ts",
+    "prettier.config.js",
+    "eslint.config.js",
+    "playwright.config.js"
+  ]
+}

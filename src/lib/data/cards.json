@@ -1,0 +1,272 @@
+[
+	{
+		"id": 1,
+		"topic": "wildlife",
+		"prompt": "Reporting an injured or endangered wild animal to DENR or NAPWC",
+		"isHelpful": true,
+		"lawTag": "RA 9147 · NAPWC",
+		"fact": "Under the Wildlife Act (RA 9147), wild animals are protected by law and should not be kept as pets. Rescue centers like NAPWC rehabilitate injured wildlife so they can safely return to the wild—not live on display like in a zoo.",
+		"discussion": "Why is turning over a wild animal to trained rescuers safer than trying to care for it at home?"
+	},
+	{
+		"id": 2,
+		"topic": "wildlife",
+		"prompt": "Buying a wild Philippine parrot or tarsier from an unlicensed street seller",
+		"isHelpful": false,
+		"lawTag": "RA 9147",
+		"fact": "RA 9147 strictly prohibits hunting, trading, or keeping threatened Philippine wildlife without a DENR permit. Buying wild pets encourages illegal poaching from our forests.",
+		"discussion": "What happens to forest wildlife when people keep wild birds or mammals in cages?"
+	},
+	{
+		"id": 3,
+		"topic": "wildlife",
+		"prompt": "Planting native Philippine trees like narra or molave along riverbanks",
+		"isHelpful": true,
+		"lawTag": "RA 9147",
+		"fact": "Native trees anchor riverbank soil against erosion and provide natural food and nesting spots for local Philippine birds and insects.",
+		"discussion": "How do native trees help both animals and nearby communities during heavy rain?"
+	},
+	{
+		"id": 4,
+		"topic": "wildlife",
+		"prompt": "Using bright camera flash when taking photos of a Philippine tarsier",
+		"isHelpful": false,
+		"lawTag": "RA 9147",
+		"fact": "Tarsiers are nocturnal animals with huge, sensitive eyes. Loud noises and camera flashes cause severe stress that can seriously harm them.",
+		"discussion": "How can visitors respect wild animals when visiting sanctuaries or parks?"
+	},
+	{
+		"id": 5,
+		"topic": "wildlife",
+		"prompt": "Leaving baby sea turtles (pawikan) undisturbed as they crawl to the sea",
+		"isHelpful": true,
+		"lawTag": "RA 9147",
+		"fact": "All five marine turtle species in the Philippines are protected under RA 9147. Hatchlings need an unobstructed path to the ocean to survive.",
+		"discussion": "Why should beachgoers keep coastlines dark and trash-free during pawikan nesting season?"
+	},
+	{
+		"id": 6,
+		"topic": "wildlife",
+		"prompt": "Releasing an unwanted pet turtle or exotic fish into a local river",
+		"isHelpful": false,
+		"lawTag": "RA 9147",
+		"fact": "Releasing non-native pets into Philippine rivers introduces invasive species that eat native fish eggs and destroy local habitats.",
+		"discussion": "Why is releasing a store-bought pet into a river dangerous for native Philippine fish?"
+	},
+	{
+		"id": 7,
+		"topic": "wildlife",
+		"prompt": "Using a slingshot or airgun to shoot wild birds in trees",
+		"isHelpful": false,
+		"lawTag": "RA 9147",
+		"fact": "Hunting or harming wild birds is illegal under RA 9147. Birds help Philippine farms and forests by spreading seeds and eating insect pests.",
+		"discussion": "How do wild birds help keep trees and gardens healthy?"
+	},
+	{
+		"id": 8,
+		"topic": "wildlife",
+		"prompt": "Visiting NAPWC quietly and following trail signs to avoid disturbing rescued wildlife",
+		"isHelpful": true,
+		"lawTag": "RA 9147 · NAPWC",
+		"fact": "NAPWC cares for rescued and injured animals recovering from illegal trade or habitat loss, so calm visitors help keep stress low for healing wildlife.",
+		"discussion": "How is a wildlife rescue and rehabilitation center like NAPWC different from a zoo?"
+	},
+	{
+		"id": 9,
+		"topic": "wildlife",
+		"prompt": "Collecting wild orchids or pitcher plants from a protected forest park",
+		"isHelpful": false,
+		"lawTag": "RA 9147",
+		"fact": "RA 9147 protects wild plants (flora) as well as animals—removing native orchids from forests destroys habitats for pollinators.",
+		"discussion": "Why should wild flowers and plants stay in the forest instead of being taken home?"
+	},
+	{
+		"id": 10,
+		"topic": "wildlife",
+		"prompt": "Protecting mangrove trees along Philippine coastlines and river mouths",
+		"isHelpful": true,
+		"lawTag": "RA 9147 · RA 8550",
+		"fact": "Mangroves act as nurseries for baby fish, crabs, and birds while shielding coastal barangays from storm waves.",
+		"discussion": "What animals live among mangrove roots near the sea?"
+	},
+	{
+		"id": 11,
+		"topic": "trash-water",
+		"prompt": "Throwing plastic wrappers into the canal or estero",
+		"isHelpful": false,
+		"lawTag": "RA 9003",
+		"fact": "The Ecological Solid Waste Management Act (RA 9003) prohibits littering in canals and waterways. Separating nabubulok and di-nabubulok trash keeps plastics out of our rivers.",
+		"discussion": "What happens to fish, birds, and our barangay streets when plastic blocks the canals?"
+	},
+	{
+		"id": 12,
+		"topic": "trash-water",
+		"prompt": "Segregating nabubulok (biodegradable) and di-nabubulok waste at school",
+		"isHelpful": true,
+		"lawTag": "RA 9003",
+		"fact": "RA 9003 requires waste segregation at source so barangay Materials Recovery Facilities (MRFs) can compost food scraps and recycle clean plastics safely.",
+		"discussion": "How can our classroom make waste segregation easier for everyone?"
+	},
+	{
+		"id": 13,
+		"topic": "trash-water",
+		"prompt": "Pouring used cooking oil or paint directly down the kitchen sink",
+		"isHelpful": false,
+		"lawTag": "RA 9275",
+		"fact": "Under the Philippine Clean Water Act (RA 9275), dumping grease and chemicals into drains pollutes rivers and lowers oxygen levels needed by fish.",
+		"discussion": "Where should used cooking oil or leftover paint go instead of the drain?"
+	},
+	{
+		"id": 14,
+		"topic": "trash-water",
+		"prompt": "Joining a barangay estero or coastal clean-up drive",
+		"isHelpful": true,
+		"lawTag": "RA 9003",
+		"fact": "Removing plastics before they reach Manila Bay or local rivers prevents marine animals from swallowing trash or getting tangled in waste.",
+		"discussion": "What kinds of trash do we see most often near waterways in our community?"
+	},
+	{
+		"id": 15,
+		"topic": "trash-water",
+		"prompt": "Burning dry leaves and plastic garbage in the backyard",
+		"isHelpful": false,
+		"lawTag": "RA 9003 · RA 8749",
+		"fact": "Open burning of waste is banned under RA 9003 and the Clean Air Act (RA 8749) because burning plastic releases toxic smoke that harms lungs and wildlife.",
+		"discussion": "What can we do with dry leaves instead of burning them?"
+	},
+	{
+		"id": 16,
+		"topic": "trash-water",
+		"prompt": "Bringing a reusable water tumbler instead of buying single-use plastic bottles",
+		"isHelpful": true,
+		"lawTag": "RA 9003",
+		"fact": "Source reduction—creating less trash in the first place—is the top priority of RA 9003 and keeps hundreds of plastic bottles out of landfills and rivers each year.",
+		"discussion": "How many single-use bottles or cups can one student save in a school month?"
+	},
+	{
+		"id": 17,
+		"topic": "trash-water",
+		"prompt": "Leaving snack wrappers on the jeepney seat or sidewalk",
+		"isHelpful": false,
+		"lawTag": "RA 9003",
+		"fact": "Litter in public places is punishable under RA 9003 because wind and rain wash street trash straight into drainage canals and rivers.",
+		"discussion": "What should you do with a wrapper if there is no trash bin nearby?"
+	},
+	{
+		"id": 18,
+		"topic": "trash-water",
+		"prompt": "Rinsing clean plastic bottles and cans before placing them in the recycling bin",
+		"isHelpful": true,
+		"lawTag": "RA 9003",
+		"fact": "Clean, dry recyclables can be processed easily by junk shops and barangay MRFs instead of being thrown into landfills.",
+		"discussion": "Why does keeping recyclables clean and dry help waste workers?"
+	},
+	{
+		"id": 19,
+		"topic": "trash-water",
+		"prompt": "Tossing old batteries or broken electronics into regular household garbage",
+		"isHelpful": false,
+		"lawTag": "RA 9003 · RA 6969",
+		"fact": "Batteries and e-waste contain toxic heavy metals that leak into soil and groundwater unless brought to special hazardous-waste drop-offs.",
+		"discussion": "Where can families safely dispose of dead batteries or broken phones?"
+	},
+	{
+		"id": 20,
+		"topic": "trash-water",
+		"prompt": "Using a reusable lunchbox and metal spoon instead of disposable styrofoam",
+		"isHelpful": true,
+		"lawTag": "RA 9003",
+		"fact": "Styrofoam breaks into tiny microplastics that never fully disappear and are easily swallowed by fish and waterbirds.",
+		"discussion": "What reusable items can we pack in our school bag every day?"
+	},
+	{
+		"id": 21,
+		"topic": "home-school",
+		"prompt": "Turning off the faucet while brushing your teeth or soaping your hands",
+		"isHelpful": true,
+		"lawTag": "ECO HABIT",
+		"fact": "Turning off the tap while brushing saves up to 10 liters of clean freshwater per minute, leaving more water in watersheds for rivers and wildlife.",
+		"discussion": "Where else at home or school can we save clean water every day?"
+	},
+	{
+		"id": 22,
+		"topic": "home-school",
+		"prompt": "Leaving classroom electric fans and lights on during lunch break",
+		"isHelpful": false,
+		"lawTag": "ECO HABIT",
+		"fact": "Wasting electricity increases power plant emissions that warm our climate and disrupt rainfall patterns for Philippine forests and rivers.",
+		"discussion": "How can our class assign an energy monitor before leaving the room?"
+	},
+	{
+		"id": 23,
+		"topic": "home-school",
+		"prompt": "Using the blank back side of old bond paper as scratch paper",
+		"isHelpful": true,
+		"lawTag": "RA 9003",
+		"fact": "Reusing paper reduces demand for logging and saves energy and water used in paper manufacturing.",
+		"discussion": "What school supplies can we reuse before throwing them away?"
+	},
+	{
+		"id": 24,
+		"topic": "home-school",
+		"prompt": "Bringing a reusable eco-bag (bayong or tote) when buying at the market",
+		"isHelpful": true,
+		"lawTag": "RA 9003",
+		"fact": "Thin plastic sando bags easily blow into canals and rivers, where sea turtles and fish mistake them for food.",
+    "discussion": "How can families remember to bring eco-bags before going to the palengke or store?"
+},
+{
+"id": 25,
+"topic": "home-school",
+"prompt": "Leaving a leaking faucet dripping for weeks without telling an adult",
+"isHelpful": false,
+"lawTag": "ECO HABIT",
+"fact": "Even a slow drip can waste over 20 liters of treated water a day—reporting leaks early protects our community water supply.",
+"discussion": "Who should we report a leaking faucet or pipe to at school or at home?"
+},
+{
+"id": 26,
+"topic": "home-school",
+"prompt": "Composting fruit peelings and vegetable scraps in a garden pit or pot",
+"isHelpful": true,
+"lawTag": "RA 9003",
+"fact": "Composting turns nabubulok kitchen waste into rich natural fertilizer for school gardens instead of smelly landfill garbage.",
+"discussion": "Which lunchbox leftovers can go into a compost bin and which ones cannot?"
+},
+{
+"id": 27,
+"topic": "home-school",
+"prompt": "Collecting rainwater in covered drums to water school plants and clean floors",
+"isHelpful": true,
+"lawTag": "ECO HABIT",
+"fact": "Rainwater harvesting reduces flooding during typhoons and saves treated tap water during dry summer months.",
+"discussion": "Why is it important to keep rainwater drums tightly covered?"
+},
+{
+"id": 28,
+"topic": "home-school",
+"prompt": "Opening the refrigerator door repeatedly just to stare inside",
+"isHelpful": false,
+"lawTag": "ECO HABIT",
+"fact": "Letting cold air escape makes the refrigerator motor work harder and consume much more electricity.",
+"discussion": "What other appliances at home use extra electricity when left plugged in or open?"
+},
+{
+"id": 29,
+"topic": "home-school",
+"prompt": "Walking or biking short distances to the sari-sari store instead of taking a tricycle",
+"isHelpful": true,
+"lawTag": "RA 8749",
+"fact": "Under the Clean Air Act (RA 8749), reducing unnecessary vehicle trips cuts exhaust fumes and keeps neighborhood air cleaner.",
+"discussion": "When is walking or biking a safe and healthy choice in our barangay?"
+},
+{
+"id": 30,
+"topic": "home-school",
+"prompt": "Throwing away half-eaten baon and food every recess",
+"isHelpful": false,
+"lawTag": "RA 9003",
+"fact": "Wasting food wastes all the water, land, and energy used to grow it—and rotting food in landfills produces greenhouse gases.",
+"discussion": "How can we serve or pack just the right amount of food so nothing goes to waste?"
+}
+]
