@@ -125,9 +125,7 @@
 </script>
 
 {#if screen !== 'title'}
-	<div class="top-bar">
-		<button class="back-btn" onclick={quitToTitle}>← Back</button>
-	</div>
+	<button class="back-btn" onclick={quitToTitle}>← Back</button>
 {/if}
 
 
@@ -169,7 +167,7 @@
 		<p class="google-sans-font">Wildlife animals found: {album.length} / {WILDLIFE_POOL.length}</p>
 
 		{#if missedCards.length > 0}
-			<ul>
+			<ul class="missed-list">
 				{#each missedCards as card (card.id)}
 					<li>
 						<strong class="google-sans-font">{card.prompt}</strong> ({card.lawTag})
