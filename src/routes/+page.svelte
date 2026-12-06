@@ -18,11 +18,7 @@
 	let currentCard = $derived(cards[cursor] ?? null);
 
 	/** @type {string[]} */
-	let album = $state(
-		typeof window !== 'undefined'
-			? JSON.parse(window.localStorage.getItem('habitap_album') || '[]')
-			: []
-	);
+	let album = $state([]);
 
 
 	/** @type {ReturnType<typeof diceRoll> | null} */
@@ -115,9 +111,6 @@
 	if (!album.includes(pulledCard.id)) {
 		isNewCard = true;
 		album = [...album, pulledCard.id];
-		if (typeof window !== 'undefined') {
-			window.localStorage.setItem('habitap_album', JSON.stringify(album));
-		}
 	} else {
 		isNewCard = false;
 	}
