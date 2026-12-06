@@ -188,9 +188,6 @@
 		<div class="gacha-card google-sans-font" data-status={pulledCard.status} onclick={(e) => e.stopPropagation()}>
 			<div class="card-header">
 				<span class="status-tag">{pulledCard.status}</span>
-				{#if isNewCard}
-					<span class="new-tag">NEW</span>
-				{/if}
 			</div>
 
 			<div class="card-art">
